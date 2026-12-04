@@ -1,7 +1,10 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/FFmpeg/nv-codec-headers.git"
-SCRIPT_COMMIT="f2053071ea93137255b6dcf42e9b4c9e0965a44e"
+# Pinned to Video Codec SDK 13.0 (min NVIDIA driver 570.0; compatible with Pascal / GTX 1050 Ti R580).
+# Change SCRIPT_COMMIT to any tag (e.g. "n13.1.15.0" for driver 610+, or "n12.2.72.0") or commit SHA to switch header versions.
+SCRIPT_COMMIT="n13.0.19.1"
+SCRIPT_TAGFILTER="n13.0.*"
 
 SCRIPT_REPO2="https://github.com/FFmpeg/nv-codec-headers.git"
 SCRIPT_COMMIT2="ced4f8eba3ba5dd431932cba17928f0dffdaeb2b"
